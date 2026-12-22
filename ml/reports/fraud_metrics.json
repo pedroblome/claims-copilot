@@ -1,0 +1,174 @@
+{
+  "features": [
+    "n_claims",
+    "n_ip_claims",
+    "ip_share",
+    "n_benes",
+    "claims_per_bene",
+    "total_reimbursed",
+    "mean_reimbursed",
+    "max_reimbursed",
+    "std_reimbursed",
+    "mean_ip_reimbursed",
+    "mean_op_reimbursed",
+    "mean_deductible",
+    "mean_claim_days",
+    "mean_los_days",
+    "n_attending",
+    "claims_per_attending",
+    "op_physician_share",
+    "mean_n_dx",
+    "mean_n_px",
+    "distinct_dx_per_claim",
+    "mean_bene_age",
+    "deceased_share",
+    "mean_chronic_conds",
+    "renal_share",
+    "n_bene_states",
+    "mean_physician_provider_count",
+    "same_day_repeat_share"
+  ],
+  "volume_features_excluded_in_behavior_model": [
+    "n_claims",
+    "n_ip_claims",
+    "n_benes",
+    "total_reimbursed",
+    "max_reimbursed",
+    "std_reimbursed",
+    "n_attending",
+    "n_bene_states",
+    "distinct_dx_per_claim"
+  ],
+  "seed": 42,
+  "split": {
+    "train": 4328,
+    "holdout": 1082
+  },
+  "assumptions": {
+    "cost_review_usd": 1000,
+    "recovery_rate": 0.1,
+    "capacity_share": 0.05
+  },
+  "results": {
+    "rule_total_reimbursed": {
+      "cv_pr_auc": 0.6713459365255722,
+      "cv_roc_auc": 0.933614360388088,
+      "holdout": {
+        "pr_auc": 0.7427183399759759,
+        "pr_auc_ci95": [
+          0.6627548516898196,
+          0.8184330462995566
+        ],
+        "roc_auc": 0.953659127380628,
+        "roc_auc_ci95": [
+          0.9353915159137618,
+          0.9687555994901361
+        ],
+        "brier": 0.06204805175645995,
+        "precision_at_top_5pct": 0.8518518518518519,
+        "recall_at_top_5pct": 0.45544554455445546,
+        "cost_threshold": {
+          "threshold": 0.042,
+          "expected_cost": 296142.0,
+          "flagged": 195,
+          "precision": 0.4512820512820513,
+          "recall": 0.8712871287128713,
+          "cost_if_no_model": 7197827.0,
+          "saving_vs_no_model": 6901685.0
+        },
+        "positive_rate": 0.0933456561922366,
+        "n": 1082
+      }
+    },
+    "logreg_baseline": {
+      "cv_pr_auc": 0.670165177137285,
+      "cv_roc_auc": 0.93442534215752,
+      "holdout": {
+        "pr_auc": 0.7605272907583622,
+        "pr_auc_ci95": [
+          0.6833816052118511,
+          0.831489982885717
+        ],
+        "roc_auc": 0.9619705089775032,
+        "roc_auc_ci95": [
+          0.9489182672005984,
+          0.9739413985600159
+        ],
+        "brier": 0.09593803222078938,
+        "precision_at_top_5pct": 0.8703703703703703,
+        "recall_at_top_5pct": 0.46534653465346537,
+        "cost_threshold": {
+          "threshold": 0.474,
+          "expected_cost": 277497.0,
+          "flagged": 241,
+          "precision": 0.3983402489626556,
+          "recall": 0.9504950495049505,
+          "cost_if_no_model": 7197827.0,
+          "saving_vs_no_model": 6920330.0
+        },
+        "positive_rate": 0.0933456561922366,
+        "n": 1082
+      }
+    },
+    "xgboost": {
+      "cv_pr_auc": 0.6726848442555213,
+      "cv_roc_auc": 0.930708106355995,
+      "holdout": {
+        "pr_auc": 0.7629912274524866,
+        "pr_auc_ci95": [
+          0.6867310198397737,
+          0.8378624376871575
+        ],
+        "roc_auc": 0.963999152208799,
+        "roc_auc_ci95": [
+          0.950389610154077,
+          0.9762735516974429
+        ],
+        "brier": 0.05122991278767586,
+        "precision_at_top_5pct": 0.8518518518518519,
+        "recall_at_top_5pct": 0.45544554455445546,
+        "cost_threshold": {
+          "threshold": 0.19499999284744263,
+          "expected_cost": 258174.0,
+          "flagged": 212,
+          "precision": 0.4481132075471698,
+          "recall": 0.9405940594059405,
+          "cost_if_no_model": 7197827.0,
+          "saving_vs_no_model": 6939653.0
+        },
+        "positive_rate": 0.0933456561922366,
+        "n": 1082
+      }
+    },
+    "xgboost_behavior_only": {
+      "cv_pr_auc": 0.564796076274644,
+      "cv_roc_auc": 0.9191019722245825,
+      "holdout": {
+        "pr_auc": 0.6185218110075916,
+        "pr_auc_ci95": [
+          0.5262084597002378,
+          0.7230033128552656
+        ],
+        "roc_auc": 0.9451055197262845,
+        "roc_auc_ci95": [
+          0.9287849002663439,
+          0.9600654943082874
+        ],
+        "brier": 0.06838107854127884,
+        "precision_at_top_5pct": 0.7407407407407407,
+        "recall_at_top_5pct": 0.39603960396039606,
+        "cost_threshold": {
+          "threshold": 0.25600001215934753,
+          "expected_cost": 300578.0,
+          "flagged": 223,
+          "precision": 0.4170403587443946,
+          "recall": 0.9207920792079208,
+          "cost_if_no_model": 7197827.0,
+          "saving_vs_no_model": 6897249.0
+        },
+        "positive_rate": 0.0933456561922366,
+        "n": 1082
+      }
+    }
+  }
+}

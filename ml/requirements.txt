@@ -1,0 +1,14 @@
+pandas==2.*
+psycopg[binary]==3.*
+kaggle
+# Days 2-3
+scikit-learn==1.*
+xgboost==3.*
+shap
+matplotlib
+jupyterlab
+# API + tests
+fastapi
+uvicorn
+pytest
+httpx

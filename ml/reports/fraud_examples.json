@@ -1,0 +1,137 @@
+[
+  {
+    "provider": "PRV52985",
+    "probability": 0.9993821382522583,
+    "flagged": true,
+    "risk_band": "high",
+    "reasons": [
+      {
+        "feature": "total_reimbursed",
+        "label": "Total amount reimbursed",
+        "value": 1720120.0,
+        "impact": 2.9692137241363525
+      },
+      {
+        "feature": "n_claims",
+        "label": "Number of claims",
+        "value": 1403.0,
+        "impact": 1.8808165788650513
+      },
+      {
+        "feature": "n_ip_claims",
+        "label": "Number of inpatient claims",
+        "value": 121.0,
+        "impact": 1.1655265092849731
+      }
+    ],
+    "true_label_fraud": true
+  },
+  {
+    "provider": "PRV52340",
+    "probability": 0.9991951584815979,
+    "flagged": true,
+    "risk_band": "high",
+    "reasons": [
+      {
+        "feature": "total_reimbursed",
+        "label": "Total amount reimbursed",
+        "value": 2540130.0,
+        "impact": 3.0351812839508057
+      },
+      {
+        "feature": "n_claims",
+        "label": "Number of claims",
+        "value": 1743.0,
+        "impact": 1.9460846185684204
+      },
+      {
+        "feature": "n_ip_claims",
+        "label": "Number of inpatient claims",
+        "value": 224.0,
+        "impact": 1.1266322135925293
+      }
+    ],
+    "true_label_fraud": true
+  },
+  {
+    "provider": "PRV54742",
+    "probability": 0.9987001419067383,
+    "flagged": true,
+    "risk_band": "high",
+    "reasons": [
+      {
+        "feature": "total_reimbursed",
+        "label": "Total amount reimbursed",
+        "value": 2969530.0,
+        "impact": 3.1675329208374023
+      },
+      {
+        "feature": "n_claims",
+        "label": "Number of claims",
+        "value": 1892.0,
+        "impact": 1.9065827131271362
+      },
+      {
+        "feature": "n_ip_claims",
+        "label": "Number of inpatient claims",
+        "value": 231.0,
+        "impact": 1.2205833196640015
+      }
+    ],
+    "true_label_fraud": true
+  },
+  {
+    "provider": "PRV56560",
+    "probability": 0.9983863830566406,
+    "flagged": true,
+    "risk_band": "high",
+    "reasons": [
+      {
+        "feature": "total_reimbursed",
+        "label": "Total amount reimbursed",
+        "value": 3212000.0,
+        "impact": 2.964439868927002
+      },
+      {
+        "feature": "n_claims",
+        "label": "Number of claims",
+        "value": 2313.0,
+        "impact": 1.9465283155441284
+      },
+      {
+        "feature": "n_ip_claims",
+        "label": "Number of inpatient claims",
+        "value": 248.0,
+        "impact": 1.1938800811767578
+      }
+    ],
+    "true_label_fraud": true
+  },
+  {
+    "provider": "PRV55215",
+    "probability": 0.9982395172119141,
+    "flagged": true,
+    "risk_band": "high",
+    "reasons": [
+      {
+        "feature": "total_reimbursed",
+        "label": "Total amount reimbursed",
+        "value": 2284560.0,
+        "impact": 3.133047342300415
+      },
+      {
+        "feature": "n_claims",
+        "label": "Number of claims",
+        "value": 3393.0,
+        "impact": 1.9754468202590942
+      },
+      {
+        "feature": "n_ip_claims",
+        "label": "Number of inpatient claims",
+        "value": 143.0,
+        "impact": 1.1210684776306152
+      }
+    ],
+    "true_label_fraud": true
+  }
+]
