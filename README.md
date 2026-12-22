@@ -84,15 +84,4 @@ cd ml
 
 Everything runs locally with Docker and Ollama (zero cost). Paid LLM APIs are used only for evaluation runs, with cached responses and a spending cap. See [docs/decisions.md](docs/decisions.md).
 
-## Progress
 
-- [x] Day 1: repo, Postgres + pgvector, loader
-- [x] Day 1: Synthea loaded (1,149 patients, 129k claims, 1.37M claim transactions)
-- [x] Kaggle fraud data loaded (5,410 providers, 558k claims)
-- [x] Fraud model: rule + logistic baselines, XGBoost, behavior-only test, SHAP reasons, cost threshold, FastAPI scoring service, 7 tests
-- [ ] Fraud model: isotonic calibration, physician-grouped split
-- [ ] Day 4: Spring Boot API
-- [ ] Days 5-6: CMS-1500 generation + LLM extraction + evaluation
-- [ ] Day 7: React review queue
-- [ ] Day 8: evals in CI, RAG
-- [ ] Day 9: demo video and final metrics
