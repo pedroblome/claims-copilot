@@ -1,5 +1,5 @@
 -- raw:      public datasets loaded as-is (lower-cased column names, text types)
--- app:      tables used by the Spring Boot API (created on Day 4 via Flyway)
+-- app:      tables used by the Spring Boot API (to be managed by Flyway)
 -- ml:       features, predictions, evaluation runs
 CREATE EXTENSION IF NOT EXISTS vector;
 CREATE SCHEMA IF NOT EXISTS raw;

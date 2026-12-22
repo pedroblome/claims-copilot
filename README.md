@@ -27,7 +27,7 @@ Requirements: Docker, Java 21, Node 20, Python 3.12.
 
 ```bash
 docker compose up -d                 # Postgres 17 + pgvector on localhost:5433
-./scripts/db_migrate.sh              # applies db/migration/*.sql (Flyway takes over on Day 4)
+./scripts/db_migrate.sh              # applies db/migration/*.sql (Flyway will own them with the Spring Boot API)
 python3 -m venv .venv && .venv/bin/pip install -r ml/requirements.txt
 ./scripts/download_fraud_data.sh     # needs a Kaggle API token, see below
 ./scripts/download_synthea.sh        # downloads Synthea and generates synthetic patients

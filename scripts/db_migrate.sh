@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Applies db/migration/*.sql in order through psql inside the container.
 # Piping over stdin keeps it working with snap-confined Docker too.
-# From Day 4 on, Flyway (Spring Boot) owns these same files.
+# Once the Spring Boot API is added, Flyway owns these same files.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 CONTAINER=${CONTAINER:-claims-postgres}

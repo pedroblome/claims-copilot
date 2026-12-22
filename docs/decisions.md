@@ -1,6 +1,6 @@
 # Decisions
 
-Short records of choices and why. Useful to explain trade-offs in reviews and interviews.
+Short records of choices and why. Useful to explain trade-offs in code reviews.
 
 ## 001: Public and synthetic data only
 **Context:** a claims AI product needs labelled data to prove accuracy, and real claims contain PHI.
@@ -10,7 +10,7 @@ Short records of choices and why. Useful to explain trade-offs in reviews and in
 ## 002: Postgres + pgvector as the single store
 **Context:** need relational data and vector search; the job also lists Oracle.
 **Decision:** Postgres 17 with pgvector for everything locally. Oracle Database Free can be added later behind the same repository layer.
-**Consequence:** one container, zero cost, and a realistic SQL dialect for interview discussion (Oracle vs. Postgres differences).
+**Consequence:** one container, zero cost, and a realistic SQL dialect; Oracle vs. Postgres differences stay visible behind the repository layer.
 
 ## 003: Local-first infrastructure
 **Decision:** Docker Compose + Ollama for development; paid LLM APIs only for evaluation runs with cached responses and a spending cap. Demo through a recorded video and, optionally, a free-tier VM with precomputed LLM outputs.
@@ -19,7 +19,7 @@ Short records of choices and why. Useful to explain trade-offs in reviews and in
 ## 004: Synthea codes are SNOMED CT, not ICD-10 / CPT
 **Context:** Synthea claims carry diagnosis and procedure codes in SNOMED CT (e.g. `314529007`). Real CMS-1500 forms use ICD-10-CM (box 21) and CPT/HCPCS (box 24D). Official SNOMED→ICD-10-CM maps need a UMLS licence.
 **Decision:** generated CMS-1500 documents print the SNOMED code plus its description, and the README states it. Extraction accuracy is measured on whatever is printed, so the metric stays valid.
-**Consequence:** honest limitation to mention in interviews; a licensed mapping is a clear "next step" for a real payer.
+**Consequence:** a documented limitation; a licensed mapping is the clear next step for a real payer.
 
 ## 005: Score providers, not claims, and compare against a rule
 **Context:** the Kaggle labels are per provider. A claim-level model would copy the provider label onto every claim and leak across a row-wise split.

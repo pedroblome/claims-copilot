@@ -1,4 +1,4 @@
-"""Scoring service: the Spring Boot backend calls this over REST (Day 4).
+"""Scoring service: called over REST by the Spring Boot backend (planned).
 
 Run: cd ml && ../.venv/bin/uvicorn claims_ml.api:app --port 8001
 """

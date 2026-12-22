@@ -9,7 +9,7 @@
 
 ## Layout
 - `docker-compose.yml`: Postgres 17 + pgvector, host port 5433.
-- `db/migration/`: versioned SQL (`V<n>__name.sql`), applied by `scripts/db_migrate.sh` now and by Flyway from Day 4.
+- `db/migration/`: versioned SQL (`V<n>__name.sql`), applied by `scripts/db_migrate.sh` until the Spring Boot API adds Flyway.
 - `ml/claims_ml/`: Python package (data loading, training, evaluation). Run as `python -m claims_ml.<module>` from `ml/`.
 - `scripts/`: data download helpers.
 
