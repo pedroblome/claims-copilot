@@ -12,3 +12,7 @@ fastapi
 uvicorn
 pytest
 httpx
+# Synthetic CMS-1500 forms (also needs poppler-utils and tesseract-ocr on the PATH)
+reportlab
+pillow
+pydantic==2.*
